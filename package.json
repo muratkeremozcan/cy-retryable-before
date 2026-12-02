@@ -50,7 +50,7 @@
     "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
-    "cypress": "16.4.0",
+    "cypress": "16.5.0",
     "cy-spok": "1.8.2",
     "cypress-data-session": "3.1.0",
     "cypress-map": "1.57.1",
